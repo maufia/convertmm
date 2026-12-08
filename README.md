@@ -137,7 +137,7 @@ Python 3.10 or later is recommended.
 Example:
 
 ```python
-from converter import convertmm
+from convertmm import convertmm
 
 convertmm(
     source="input.mm",

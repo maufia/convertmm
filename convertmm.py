@@ -203,7 +203,7 @@ def render_markdown(
 # Main conversion
 # --------------------------------------------------
 
-def convert(
+def convertmm(
     source: str | Path,
     destination: str | Path,
 ):
@@ -220,7 +220,7 @@ def convert(
 
 if __name__ == "__main__":
 
-    convert(
+    convertmm(
         "test_files/input.mm",
         "test_files/output.md",
     )
